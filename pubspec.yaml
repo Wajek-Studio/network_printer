@@ -1,7 +1,7 @@
 name: network_printer_plugin
 description: "A new Flutter plugin project."
 version: 0.0.1
-homepage:
+homepage: https://github.com/mochrira/network_printer
 
 environment:
   sdk: ^3.10.8
