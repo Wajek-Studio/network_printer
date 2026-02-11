@@ -1,5 +1,5 @@
 name: network_printer_plugin
-description: "A new Flutter plugin project."
+description: "Plugin for communicate with network thermal printer"
 version: 0.0.1
 homepage: https://github.com/mochrira/network_printer
 
